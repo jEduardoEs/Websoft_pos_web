@@ -75,12 +75,13 @@ export function printCotizacionHTML(cot: any) {
       <div class="brand-sub">Guastatoya · El Progreso · Guatemala</div>
     </div>
   </div>
-  <div class="co-info">
-    <strong>WEBSOFT SOLUTIONS</strong>
-    Barrio el Calvario, Guastatoya, El Progreso<br>
-    TEL: (502) 3836-1044 / 3671-4377<br>
-    www.websoftsolutions.com.gt
-  </div>
+<div class="co-info">
+  <strong>WEBSOFT SOLUTIONS</strong>
+  NIT: 11547141-3<br>
+  Guastatoya, El Progreso<br>
+  TEL: (502) 3836-1044 / 3671-4377<br>
+  www.websoftsolutions.com.gt
+</div>
 </div>
 
 <div class="banner">C O T I Z A C I O N</div>
