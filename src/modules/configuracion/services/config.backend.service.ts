@@ -5,8 +5,8 @@ export class ConfigBackendService {
   static readonly DEFAULTS: Record<string, string> = {
     // Empresa
     empresa_nombre: 'WebSoft Solutions',
-    empresa_nit: 'CF',
-    empresa_direccion: 'Barrio el Calvario, Guastatoya, El Progreso',
+    empresa_nit: '11547141-3',
+    empresa_direccion: 'Guastatoya, El Progreso',
     empresa_telefono: '3836-1044 / 3671-4377',
     empresa_email: '',
     empresa_web: 'websoftsolutions.com.gt',
