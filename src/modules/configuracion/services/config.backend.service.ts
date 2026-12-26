@@ -72,7 +72,7 @@ export class ConfigBackendService {
 
     const d = {
       empresa_nombre: cfg.empresa_nombre || 'WebSoft Solutions',
-      empresa_nit: cfg.empresa_nit || '',
+      empresa_nit: cfg.empresa_nit || '11547141-3',
       empresa_telefono: cfg.empresa_telefono || '3836-1044 / 3671-4377',
       empresa_web: cfg.empresa_web || 'websoftsolutions.com.gt',
       empresa_direccion: cfg.empresa_direccion || 'Guastatoya, El Progreso',
